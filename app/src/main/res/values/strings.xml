@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">callsave</string>
+    <string name="service_label">callsave call recorder</string>
+    <string name="service_description">Lets callsave record your phone calls automatically. It does not read your screen or replace your Phone app. It only starts recording when a call begins and stops when it ends.</string>
+</resources>
